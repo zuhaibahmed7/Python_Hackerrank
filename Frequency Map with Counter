@@ -1,0 +1,8 @@
+from collections import Counter
+def get_frequency(text):
+    text = text.lower().replace(" ", "")
+    return Counter(text)
+
+text = "Python Programming"
+print(f"Original text is :{text}")
+print(f"Freequency map: ",get_frequency(text))
