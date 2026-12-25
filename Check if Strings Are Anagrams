@@ -1,0 +1,9 @@
+def check_anagrams(string1, string2):
+    string1 = sorted(string1.lower().replace(" ", ""))
+    string2 = sorted(string2.lower().replace(" ", ""))
+
+    return string1 == string2
+
+string1 = "listen"
+string2 = "silent"
+print(f"is {string1} anagram of {string2}: ", check_anagrams(string1, string2))
