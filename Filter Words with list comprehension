@@ -1,0 +1,3 @@
+lst = ["apple", "bat", "cherry", "dog", "elderberry"]
+newLst = [w.upper() for w in lst if len(w) >=4 ]
+print(newLst)
