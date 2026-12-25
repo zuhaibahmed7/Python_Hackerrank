@@ -1,0 +1,6 @@
+def reverse_individual_words(sentence):
+    splitted = sentence.split()
+    reversed_lst = [w[::-1] for w in splitted]
+    return " ".join(reversed_lst)
+    # join() reverses connects the multiple strings using the separator
+print(reverse_individual_words("Python is awesome"))
