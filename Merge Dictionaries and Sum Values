@@ -1,0 +1,10 @@
+def merg_dicts(a, b):
+    result = b.copy()
+    for key, value in a.items():
+        result[key] = result.get(key, 0) + value
+    return result
+    
+dict_a = {'a': 10, 'b': 20}
+dict_b = {'b': 5, 'c': 15}
+
+print(merg_dicts(dict_a, dict_b))
