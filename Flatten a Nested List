@@ -1,0 +1,12 @@
+def flatten(lst):
+    flatten_lst = []
+    for item in lst:
+        if isinstance(item, list):
+            flatten_lst.extend(flatten(item))  #extend add the items in the list individually
+        else:
+            flatten_lst.append(item)
+    return flatten_lst
+
+
+nested_data = [1, [2, 3], [4, [5, 6]], 7]
+print(flatten(nested_data))
