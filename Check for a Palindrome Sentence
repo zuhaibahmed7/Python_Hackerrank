@@ -1,0 +1,8 @@
+def is_palindrome_sentence(sentence):
+    cleaned_lst = [chr.lower() for chr in sentence if chr.isalnum()]    # remove the punctuation and o
+    chars_string = "".join(cleaned_lst)  # combines multiple strings into one string single
+    return chars_string == chars_string[::-1]
+
+
+print(is_palindrome_sentence("A man, a plan, a canal: Panama"))
+     
