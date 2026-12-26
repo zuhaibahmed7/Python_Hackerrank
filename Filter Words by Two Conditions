@@ -1,0 +1,4 @@
+words = ["apple", "education", "ice", "ocean", "python", "umbrella"]
+
+filtered_list = [w for w in words if len(w)>5 and w[0] in "aeiou"]
+print(filtered_list)
