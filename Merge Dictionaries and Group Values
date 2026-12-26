@@ -1,0 +1,16 @@
+def merged_dictionary(dict1, dict2):
+    combined = {}
+    all_keys = set(dict1.keys() | dict2.keys())
+
+    for key in all_keys:
+        values_lst = []
+        if key in dict1:
+            values_lst.append(dict1[key])
+        if key in dict2:
+            values_lst.append(dict2[key])
+        combined[key] = values_lst
+    return combined
+
+d1 = {"a": 1, "b": 2}
+d2 = {"b": 3, "c": 4}
+print(f"Grouped Merge: {merged_dictionary(d1, d2)}")
