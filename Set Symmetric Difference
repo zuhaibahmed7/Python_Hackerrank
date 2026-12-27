@@ -1,0 +1,10 @@
+def get_exclusive_ids(ids1, ids2):
+    a = set(ids1)
+    b = set(ids2)    
+    return a ^ b
+
+list1 = [101, 102, 103]
+list2 = [103, 104, 105]
+
+exclusive = get_exclusive_ids(list1, list2)
+print(f"IDs in exactly one list: {exclusive}")
