@@ -1,0 +1,18 @@
+def validate_relationships(list1, list2):
+    a = set(list1)
+    b = set(list2)
+
+    if a.issubset(b):
+        print("A is subset of b")
+    elif a.issuperset(b):
+        print("A is superset of b")
+    elif a.isdisjoint(b):
+        print("A is disjoint of b")
+
+
+list1 = [1, 2] 
+list2 = [1, 2, 3, 4]
+
+validate_relationships(list1, list2)
+
+
