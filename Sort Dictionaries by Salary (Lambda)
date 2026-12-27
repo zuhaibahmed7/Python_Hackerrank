@@ -1,0 +1,10 @@
+employees = [
+    {"name": "Alice", "salary": 50000},
+    {"name": "Bob", "salary": 70000},
+    {"name": "Charlie", "salary": 60000}
+]
+
+sorted_dictionary = sorted(employees, key = lambda x : x["salary"], reverse = True)
+
+for emp in sorted_dictionary:
+    print(emp)
