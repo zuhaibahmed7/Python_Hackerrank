@@ -1,0 +1,31 @@
+from collections import deque
+
+class Queue:
+    def __init__(self):
+        self.buffer = deque()
+    def enqueue(self, item):
+        self.buffer.append(item)
+    def dequeue(self):
+        if len(self.buffer) == 0:
+            return "Queue is empty"
+        self.buffer.popleft()
+    def peek(self):
+        return self.buffer[0] if self.buffer else None
+    def display2(self):
+        return self.buffer if self.buffer else None
+        
+
+
+que = Queue()
+
+que.enqueue(9)
+que.enqueue(10)
+que.enqueue(11)
+que.enqueue(12)
+que.enqueue(13)
+print(que.display2())
+print(que.peek())
+que.dequeue()
+que.dequeue()
+que.dequeue()
+print(que.display2())
